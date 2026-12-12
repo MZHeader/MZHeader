@@ -8,7 +8,7 @@ Security Researcher at CrowdStrike. Interested in malware analysis, reverse engi
 | --- | --- |
 | [TryBypassMe Kernel Edition](https://mzheader.tech/posts/trybypassme-kernel-edition-writeup.html) | Windows kernel reverse engineering |
 | [PirateFi on Steam](https://mzheader.tech/posts/picking-apart-piratefi.html) | A Steam game that shipped with the Vidar infostealer |
-| [From ClickFix to MacSync](https://mzheader.tech/posts/clickfix-to-macsync.html) | What happened to Trezor Suite and Ledger Live on macOS |
+| [From ClickFix to MacSync](https://mzheader.tech/posts/clickfix-to-macsync.html) | macOS malware analysis |
 | [Huntress CTF 2024 and 2025](https://mzheader.tech/tags/ctf.html) | 23 challenges, including Zulu, GoCrackMe and Rust Tickler |
 
 More write-ups at <https://mzheader.tech/>.
